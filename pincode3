@@ -1,0 +1,6 @@
+# Set remote origin (replace YOUR-USERNAME with your GitHub username)
+git remote add origin https://github.com/sureshkumarsskar-SSK/600107-postal-map.git
+
+# Push to GitHub (main branch)
+git branch -M main
+git push -u origin main
